@@ -1,6 +1,6 @@
 ![Neural Crest banner image](https://github.com/WhoIsJack/WhoIsJack/blob/main/NC_banner.png?raw=true)
 
-### Heya, I'm Jonas,
+### Hi! I'm Jonas,
 
 a **systems biologist** who studies **how cells self-organize and cooperate** to perform sophisticated biological functions, such as building organs during embryonic development. To do this, I combine **experiments** (mainly zebrafish fluorescence microscopy), **computation** (including image analysis, data science, & simulations), and **theory** (from modeling all the way to philosophy). For my computational work I primarily use **python**.
 
@@ -38,7 +38,7 @@ Currently, I work as a postdoctoral researcher in the [Mayor lab](https://mayorl
     - Paper: https://doi.org/10.1038/s41556-026-02058-9
     - Repo: https://github.com/WhoIsJack/ectoderm-myeloid-tracking-analysis
 
-- Wu, ..., and Hartmann (2025): _DySTrack: a modular smart microscopy tool for live tracking of dynamic samples on modern commercial microscopes_
+- Wu, [...], & Hartmann (2025): _DySTrack: a modular smart microscopy tool for live tracking of dynamic samples on modern commercial microscopes_
     - Paper: https://doi.org/10.1242/jcs.264728
     - Repo: https://github.com/WhoIsJack/DySTrack
 
